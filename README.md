@@ -7,7 +7,7 @@
 </a>
 
 <p>
-MS Computer Science @ USC · AI Research Engineer · Los Angeles, CA
+MS Computer Science @ USC · AI Software Engineer · Los Angeles, CA
 </p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle)
